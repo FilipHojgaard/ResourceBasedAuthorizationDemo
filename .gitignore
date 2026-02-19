@@ -1,0 +1,28 @@
+# Claude
+CLAUDE.md
+memory/
+
+# User secrets and JWT keys
+**/secrets.json
+
+# Build output
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Rider
+.idea/
+
+# ASP.NET Core
+**/appsettings.Development.json
+
+# Entity Framework migrations (optional - remove this line if you want migrations in source control)
+# **/Migrations/
+
+# OS
+.DS_Store
+Thumbs.db
